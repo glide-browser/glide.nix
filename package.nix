@@ -34,7 +34,7 @@ let
 
   pname = "glide-browser-bin-unwrapped";
 
-  version = "0.1.66a";
+  version = "0.1.67a";
 in
 
 stdenv.mkDerivation {
@@ -45,19 +45,19 @@ stdenv.mkDerivation {
       sources = {
         "x86_64-linux" = fetchurl {
           url = "https://github.com/glide-browser/glide/releases/download/${version}/glide.linux-x86_64.tar.xz";
-          sha256 = "sha256-hUtwR5VXqFoyki9mze7t4cWhunryr52BfKdUqq/fMPE=";
+          sha256 = "sha256-G/VXOBdsNWYObia6omRDfufkaz9zk/ygTkv2MLsgPZA=";
         };
         "aarch64-linux" = fetchurl {
           url = "https://github.com/glide-browser/glide/releases/download/${version}/glide.linux-aarch64.tar.xz";
-          sha256 = "sha256-IBdN7nl9NMphUN2SIx9xUtwSJIDZDpNo4aVvaPsEHjU=";
+          sha256 = "sha256-BbmBgJSrmboS5sCteDkI0KEGtvYseHN7+tGEktiIBzM=";
         };
         "x86_64-darwin" = fetchurl {
           url = "https://github.com/glide-browser/glide/releases/download/${version}/glide.macos-x86_64.dmg";
-          sha256 = "sha256-0i08XlCX/Ug2/oqJELA120GZsc/66SmXki29ZTZIOD8=";
+          sha256 = "sha256-jhtTO5TAYOnBc/aeLNa/Q0XAdU3lK/HDm7HGbISayJw=";
         };
         "aarch64-darwin" = fetchurl {
           url = "https://github.com/glide-browser/glide/releases/download/${version}/glide.macos-aarch64.dmg";
-          sha256 = "sha256-+K7T4gc37QjdCeYfKQQ924pvZn7CjI71RLXrqBNLQXE=";
+          sha256 = "sha256-YsijG5Ijlc553iKoLt1PtkxxNlXE5uo6AhGlGSJ71EI=";
         };
       };
     in
